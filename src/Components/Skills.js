@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import SkillCard from './SkillCard';
 
 import htmlLogo from '../assets/icons/html.png';
 import cssLogo from '../assets/icons/css.png';
@@ -105,28 +106,12 @@ const Skills = () => {
 
                             <div className="tools-grid">
                                 {filteredTools.map((tool, index) => (
-                                    <div
+                                    <SkillCard
                                         key={index}
-                                        className={`tool-card ${activeTool === tool.name ? 'active' : ''}`}
-                                        onClick={() => setActiveTool(tool.name)}
-                                    >
-                                        <div className="tool-logo-wrapper">
-                                            <img src={tool.img} alt={tool.name} className="tool-logo-img" />
-                                        </div>
-                                        <span className="tool-name">{tool.name}</span>
-
-                                        {/* NOUVELLE SECTION : Barre de progression */}
-                                        <div className="tool-progress-container">
-                                            <div className="tool-progress-bar">
-                                                <div
-                                                    className="tool-progress-fill"
-                                                    style={{ width: `${tool.level}%` }}
-                                                ></div>
-                                            </div>
-                                            <span className="tool-progress-text">{tool.level}%</span>
-                                        </div>
-
-                                    </div>
+                                        tool={tool}
+                                        activeTool={activeTool}
+                                        setActiveTool={setActiveTool}
+                                    />
                                 ))}
                             </div>
                         </div>

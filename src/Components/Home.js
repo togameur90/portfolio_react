@@ -7,7 +7,7 @@ import Light from '../assets/images/light.jpg';
 const Home = ({ setCurrentPage }) => {
 
     React.useEffect(() => {
-            document.title = "Tom Marcheron - Accueil";
+        document.title = "Tom Marcheron - Accueil";
     }, []);
     // Fonction pour sauvegarder la destination et changer de page
     const handleDomainClick = (sectionId) => {
@@ -23,7 +23,7 @@ const Home = ({ setCurrentPage }) => {
                     <div className="hero-badge">
                         <span>🎓 ÉTUDIANT EN BUT MMI</span>
                     </div>
-                    <h1 className="hero-title">Tom <br />Marcheron</h1>
+                    <h1 className="hero-title">Tom <br />MARCHERON</h1>
                     <p className="hero-subtitle">
                         Étudiant créatif et passionné par le <strong className="text-highlight">Design</strong>, le <strong className="text-highlight">Développement Web</strong> et l'<strong className="text-highlight">Audiovisuel</strong>.
                     </p>
